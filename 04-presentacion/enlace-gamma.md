@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Convivencia-digital-y-rol-de-la-preceptoria-trfeopegjchng69
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
