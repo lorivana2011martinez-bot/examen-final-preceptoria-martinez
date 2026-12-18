@@ -13,9 +13,15 @@ Las funciones de la preceptoría que describo son una interpretación mía de es
 Para prevenir, conviene hacer un taller sobre ciberacoso y acordar con el curso normas para el grupo de mensajería. Para abordar el caso, conviene hacer entrevistas individuales y, si la víctima está de acuerdo, una instancia de diálogo o mediación. Después corresponde aplicar medidas reparadoras en lugar de castigos y hacer seguimiento.
 
 ## Búsqueda 2
-- **Pregunta que hice:** 
-- **Dato obtenido:**
+- **Pregunta que hice:** brevemente responde, solo texto formulado, al acoso y burlas en grupos de mensajería entre adolescentes: señales de alerta y cómo se aborda desde la escuela, Qué le corresponde hacer a la preceptoría, y qué acciones conviene proponer para prevenir y abordar las situaciones de burlas en el grupo de mensajería del curso?
+- **Dato obtenido:** Las burlas en un grupo de mensajería del curso son un problema de convivencia que la escuela debe abordar, aunque ocurran fuera del horario o del edificio escolar. [navegador.defensoria.org](https://navegador.defensoria.org.ar/preguntas-y-temas/mi-hijo-me-dice-que-en-su-escuela-el-o-un-amigo-sufren-acoso-escolar-o/)
+
+Entre las señales de alerta en quien las recibe se observan aislamiento en el aula y rechazo a ir a la escuela. También se ve tensión o ansiedad con el celular, cambios de ánimo y menos relación con compañeros. En la dinámica del grupo aparecen memes o capturas con intención burlona, risas o silencios cómplices frente a ciertos nombres y grupos paralelos para excluir a alguien. Otra señal es que los conflictos digitales empiecen a verse en el aula. [campuseducativo.santafe.edu](https://campuseducativo.santafe.edu.ar/wp-content/uploads/sites/3/2026/03/CajaHerramientas_01.pdf)
+
+La preceptoría, que está en contacto diario con el curso, puede detectar estas señales y escuchar de forma privada y respetuosa a quien las sufre, sin interrogarlo ni hacerlo sentir responsable. También le toca registrar los hechos, por ejemplo con capturas que aporten los propios estudiantes, e informar por escrito al equipo directivo. Allí se decide activar el protocolo y aplicar el Acuerdo de Convivencia con sanciones formativas, sin apartar a nadie de la escuela. Esta división de tareas es una interpretación mía, porque no encontré un texto de Misiones que fije las funciones del preceptor ante el ciberacoso. [elportaleducativo](https://elportaleducativo.com/ciberacoso-escolar-como-detectarlo-a-tiempo-y-que-hacer-desde-la-escuela-para-proteger-a-los-estudiantes/)
+
+Para prevenir, conviene trabajar el tema en tutoría y acordar con el curso normas para el grupo, que se pueden incorporar al Acuerdo de Convivencia. También sirven las campañas de buen trato hechas por los propios estudiantes. Para abordar un caso, conviene hacer entrevistas individuales y ofrecer una instancia de diálogo o mediación si la víctima está de acuerdo. Después se proponen medidas reparadoras, se convoca a las familias y se hace seguimiento. Si hace falta, se deriva a los equipos especializados o a los servicios de protección de derechos . [elportaleducativo](https://elportaleducativo.com/ciberacoso-escolar-como-detectarlo-a-tiempo-y-que-hacer-desde-la-escuela-para-proteger-a-los-estudiantes/)
 
 ## Búsqueda 3
-- **Pregunta que hice:**
+- **Pregunta que hice:** 
 - **Dato obtenido:**
